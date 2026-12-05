@@ -34,3 +34,6 @@ DOMAIN-SUFFIX,transferwise.com
 # > PayPal
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypalobjects.com
+
+# > VoIP.ms
+DOMAIN-SUFFIX,voip.ms
