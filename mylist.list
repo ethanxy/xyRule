@@ -1,0 +1,36 @@
+
+# > RBC
+DOMAIN-SUFFIX,rbc.com
+DOMAIN-SUFFIX,rbcroyalbank.com
+DOMAIN-SUFFIX,royalbank.com
+DOMAIN-SUFFIX,rbcdirectinvesting.com
+
+# > TD
+DOMAIN-SUFFIX,td.com
+DOMAIN-SUFFIX,tdcanadatrust.com
+DOMAIN-SUFFIX,tdbank.com
+
+# > Wealthsimple
+DOMAIN-SUFFIX,wealthsimple.com
+DOMAIN-SUFFIX,wealthsimple.ca
+DOMAIN-SUFFIX,simpletax.ca
+
+# > Interac
+DOMAIN-SUFFIX,interac.ca
+
+# > Interactive Brokers
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,interactivebrokers.ca
+DOMAIN-SUFFIX,ibkr.com
+
+# > Standard Chartered
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com
+
+# > Wise
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+
+# > PayPal
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
