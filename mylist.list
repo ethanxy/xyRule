@@ -53,3 +53,6 @@ DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,maps.app.goo.gl
 DOMAIN-SUFFIX,goo.gl
+
+# > Car.gr 直连接
+DOMAIN-SUFFIX,car.gr,DIRECT
