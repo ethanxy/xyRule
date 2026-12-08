@@ -54,5 +54,9 @@ DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,maps.app.goo.gl
 DOMAIN-SUFFIX,goo.gl
 
+# > mail ios 直连
+DOMAIN-SUFFIX,mail.me.com,DIRECT
+DOMAIN-SUFFIX,mail.icloud.com,DIRECT
+
 # > Car.gr 直连接
 DOMAIN-SUFFIX,car.gr,DIRECT
